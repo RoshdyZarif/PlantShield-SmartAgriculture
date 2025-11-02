@@ -102,7 +102,9 @@ PlantShield/
 ## 🎓 Academic Information
 
 **Bachelor of Computer Science**
+
 **El Sherouk Academy**
+
 **Graduation Project:** *Plant Shield – Smart Agriculture System*
 
 ---
